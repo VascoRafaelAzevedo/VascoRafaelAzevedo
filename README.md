@@ -17,7 +17,7 @@
 
 **<h3 align="left">Rapid Fire</h3>**
 
-- 💼 I'm currently working on: **💻 Developing a new Android Native app for exercise and reabilitation of physical therapy clients**
+- 💼 I'm currently working on: **💻A new Android Native app for exercise and reabilitation of physical therapy clients**
 - 🌱 I'm currently learning: **📚 Exploring Rust oriented to Backend and Systems/Network programming**
 - 💬 Ask me about: **💡 C, C++, Java, Rust, Typescript,  PostgresSQL, RESTful APIs**
 
